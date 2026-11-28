@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="GenZie Tools — kumpulan alat digital gratis yang cepat, praktis, dan berjalan langsung di browser.">
+  <title>GenZie Tools — Smart Utilities</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-locked">
+
+  <section id="siteLoginGate" class="site-login-gate" aria-label="Login GenZie Tools">
+    <form id="siteLoginForm" class="site-login-card" autocomplete="on">
+      <div class="site-login-logo"><img src="auth-logo.png" alt="GenZie Tools Logo"></div>
+      <div class="site-login-kicker">SECURE ACCESS</div>
+      <h1 id="siteAuthTitle">Masuk ke GenZie Tools</h1>
+      <p id="siteAuthSubtitle">Masukkan username dan password untuk melanjutkan.</p>
+      <label for="siteLoginUsername">Username</label>
+      <input id="siteLoginUsername" name="username" type="text" placeholder="Username" autocomplete="username" minlength="3" required>
+      <label for="siteLoginPassword">Password</label>
+      <div class="auth-password-group">
+        <input id="siteLoginPassword" name="password" type="password" placeholder="Password" autocomplete="current-password" minlength="6" required>
+        <button class="auth-show-password" type="button" data-target="siteLoginPassword" aria-label="Tampilkan password">Tampilkan</button>
+      </div>
+      <div id="siteRegisterExtra" hidden>
+        <label for="siteRegisterConfirm">Konfirmasi password</label>
+        <div class="auth-password-group">
+          <input id="siteRegisterConfirm" name="confirmPassword" type="password" placeholder="Ulangi password" autocomplete="new-password" minlength="6">
+          <button class="auth-show-password" type="button" data-target="siteRegisterConfirm" aria-label="Tampilkan konfirmasi password">Tampilkan</button>
+        </div>
+      </div>
+      <label class="site-login-remember" id="siteRememberRow"><input id="siteLoginRemember" type="checkbox" checked> Tetap masuk di perangkat ini</label>
+      <button id="siteAuthSubmit" type="submit">LOGIN →</button>
+      <p id="siteLoginError" class="site-login-error" role="alert" aria-live="polite"></p>
+      <button id="siteAuthSwitch" class="site-auth-switch" type="button">Belum punya akun? Daftar</button>
+      <div class="site-login-foot">GenZie Tools · Access Gateway</div>
+    </form>
+  </section>
+
+  <header class="topbar">
+    <a class="brand" href="#/"><img class="brand-logo" src="logo-genzie.png" alt=""><span>GenZie<span class="brand-light">TOOLS</span></span></a>
+    <nav aria-label="Navigasi utama"><a href="#/">Beranda</a><a href="#/about">Tentang</a></nav>
+    <button class="theme-btn" id="themeToggle" aria-label="Ganti tema">◐</button>
+  </header>
+  <section class="persistent-video-banner" aria-label="Banner video GenZie">
+    <video id="siteBannerVideo" autoplay muted loop playsinline preload="auto" poster="logo-genzie.jpg">
+      <source src="banner-video.mp4" type="video/mp4">
+    </video>
+    <div class="video-banner-shade"><span>GENZIE TOOLS</span><strong>One workspace. Many possibilities.</strong></div>
+  </section>
+  <main id="app" class="container" aria-live="polite">
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> DIGITAL TOOLKIT · GRATIS</div>
+      <h1>Semua alat digital.<br><span>Satu tempat.</span></h1>
+      <p class="hero-copy">Tools produktivitas, generator teks, dan materi belajar SMP dalam satu tempat yang praktis dan responsif.</p>
+      <label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="" aria-label="Cari tools" autocomplete="off"><kbd>/</kbd></label>
+      
+    </section>
+    <section class="tool-section">
+      <div class="section-heading"><div><div class="eyebrow">JELAJAHI KOLEKSI</div><h2>Temukan tools kamu</h2></div><span id="toolCount" class="count-pill">0 tools</span></div>
+      <div id="categoryFilters" class="filters"></div>
+      <div id="toolGrid" class="tool-grid"></div>
+      <div id="emptyState" class="empty hidden">Tidak ada tools yang cocok. Coba kata kunci lain.</div>
+    </section>
+    <footer><span class="brand-mini">GenZie Tools</span><span>Dibuat dari nol · Data diproses di perangkatmu</span><span>© <span id="year"></span></span></footer>
+  </main>
+  <script src="auth-config.js"></script>
+  <script src="auth.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
